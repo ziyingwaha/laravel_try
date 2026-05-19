@@ -1,0 +1,51 @@
+/node_modules
+/.env
+/.env.local
+/.env.*.local
+/vendor
+/venv
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日誌文件
+storage/logs/*.log
+*.log
+
+# 臨時文件
+*.tmp
+.cache/
+
+# 數據庫
+*.sqlite
+*.sqlite3
+
+# Laravel 特定
+bootstrap/cache/*
+storage/app/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+public/uploads/*
+
+# 編譯後文件
+public/mix-manifest.json
+public/css/
+public/js/
+public/fonts/
+
+# PHP
+.php_cs.cache
+
+# Composer 鎖定文件（可選，通常提交）
+# composer.lock
